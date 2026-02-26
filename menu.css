@@ -1,0 +1,40 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    padding: 30px;
+}
+
+.cheesecake-table,
+.hours-table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+.cheesecake-table td,
+.hours-table th,
+.hours-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.cheesecake-table tr:nth-child(even),
+.hours-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.cheesecake-table tr:hover,
+.hours-table tr:hover {
+    background-color: #ddd;
+}
+
+.cheesecake-table th,
+.hours-table th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: center;
+    background-color: #0D1B2A;
+    color: white;
+}

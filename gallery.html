@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - La Fabrique</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <svg onclick="toggleNav(true)" class="burger_icon" xmlns="http://www.w3.org/2000/svg" width="34px"
+                height="27px" viewBox="0 0 34 27">
+                <rect fill="#FFFFFF" width="34" height="4" />
+                <rect y="11" fill="#FFFFFF" width="34" height="4" />
+                <rect y="23" fill="#FFFFFF" width="34" height="4" />
+            </svg>
+            <span class="cross_icon" onclick="toggleNav(false)">X</span>
+            <menu class="menu">
+                <img src="./Untitled1.jpg" alt="La Fabrique Restaurant Logo" class="imglogo">
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="./menu.html">Menu</a></li>
+                <li><a href="./reservation.html">Reservation</a></li>
+                <li><a href="./about.html">À propos</a></li>
+                <li><a href="./gallery.html">Galerie</a></li>
+                <li><a href="./contact.html">Contact</a></li>
+                <li class="langue">
+                    <select name="langues" id="langue-select">
+                        <option value="FR">FR</option>
+                        <option value="EN">EN</option>
+                        <option value="NL">NL</option>
+                        <option value="DE">DE</option>
+                    </select>
+                </li>
+            </menu>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="gallery-title">Galerie</h1>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="./pexels-sylwester-ficek-154797634-19525903.jpg" alt="Piece of cake">
+            </div>
+            <div class="gallery-item">
+                <img src="./pexels-pixabay-461060.jpg" alt="Baguette">
+            </div>
+            <div class="gallery-item">
+                <img src="./pexels-donaldtong94-2205270.jpg" alt="Dessert">
+            </div>
+            <div class="gallery-item">
+                <img src="./pexels-andy-barbour-6963715.jpg" alt="Preparing a cake">
+            </div>
+            <div class="gallery-item">
+                <img src="./pexels-mariana-kurnyk-844465-1775029.jpg" alt="Croissant and cafe">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="section_container">
+            <div class="footer_section">
+                <div class="links">
+                    <ul>
+                        <li><a href="./index.html">Accueil</a></li>
+                        <li><a href="./menu.html">Menu</a></li>
+                        <li><a href="./reservation.html">Reservation</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="gallery.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_logo">
+                    <a href="index.html">
+                        <img src="./Untitled1.jpg" alt="La Fabrique Logo">
+                    </a>
+                </div>
+                <div class="contact">
+                    <ul>
+                        <li><i class='bx bx-current-location'></i> <span>Adresse</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>Chemin de Weyler</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>6700</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>Arlon</span></li>
+                        <li><i class='bx bxs-phone-call'></i> <span>+32 49424 6993</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Besar Kali. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    <script type="application/javascript">
+        const menu = document.querySelector('.menu');
+        function toggleNav(isOpen) {
+            if (isOpen) {
+                menu.classList.add('open');
+            } else {
+                menu.classList.remove('open');
+            }
+        }
+    </script>
+</body>
+
+</html>

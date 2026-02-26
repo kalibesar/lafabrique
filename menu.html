@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - La Fabrique</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <svg onclick="toggleNav(true)" class="burger_icon" xmlns="http://www.w3.org/2000/svg" width="34px"
+                height="27px" viewBox="0 0 34 27">
+                <rect fill="#FFFFFF" width="34" height="4" />
+                <rect y="11" fill="#FFFFFF" width="34" height="4" />
+                <rect y="23" fill="#FFFFFF" width="34" height="4" />
+            </svg>
+            <span class="cross_icon" onclick="toggleNav(false)">X</span>
+            <menu class="menu">
+                <img src="./Untitled1.jpg" alt="Logo" class="imglogo">
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="./menu.html">Menu</a></li>
+                <li><a href="./reservation.html">Reservation</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="gallery.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="langue">
+                    <select name="langues" id="langue-select">
+                        <option value="FR">FR</option>
+                        <option value="EN">EN</option>
+                        <option value="NL">NL</option>
+                        <option value="DE">DE</option>
+                    </select>
+                </li>
+            </menu>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="menu-content">
+            <h1>Notre Menu</h1>
+            <div class="menu-items">
+                <h3>Classic NY Cheesecake</h3>
+                <p>Creamy Classic New York Cheesecake with a touch of vanilla & a crunchy homemade cookie crust.</p>
+                <table class="cheesecake-table">
+                    <tr>
+                        <th>Article</th>
+                        <th>Price</th>
+                    </tr>
+                    <tr>
+                        <td>A slice</td>
+                        <td>€5.80</td>
+                    </tr>
+                    <tr>
+                        <td>Small Cheesecake - 6 pcs</td>
+                        <td>€27</td>
+                    </tr>
+                    <tr>
+                        <td>Medium Cheesecake - 10 pcs</td>
+                        <td>€37</td>
+                    </tr>
+                    <tr>
+                        <td>Big Cheesecake - 14 pcs</td>
+                        <td>€42</td>
+                    </tr>
+                </table>
+
+                <h3>Speculoos Cheesecake</h3>
+                <p>Speculoos everything. Speculoos Cheesecake creamy filling, topped with a speculoos cream & a
+                    speculoos crust.</p>
+                <table class="cheesecake-table">
+                    <tr>
+                        <th>Article</th>
+                        <th>Price</th>
+                    </tr>
+                    <tr>
+                        <td>A slice</td>
+                        <td>€6.20</td>
+                    </tr>
+                    <tr>
+                        <td>Small Cheesecake - 6 pcs</td>
+                        <td>€29</td>
+                    </tr>
+                    <tr>
+                        <td>Medium Cheesecake - 10 pcs</td>
+                        <td>€39</td>
+                    </tr>
+                    <tr>
+                        <td>Big Cheesecake - 14 pcs</td>
+                        <td>€44</td>
+                    </tr>
+                </table>
+
+                <h3>Key Lime Pie Cheesecake</h3>
+                <p>Sweet & sour creamy Key Lime Cheesecake filling on our own cookie crust, topped with key lime zest &
+                    whipped cream dollops.</p>
+                <table class="cheesecake-table">
+                    <tr>
+                        <th>Article</th>
+                        <th>Price</th>
+                    </tr>
+                    <tr>
+                        <td>A slice</td>
+                        <td>€6.20</td>
+                    </tr>
+                    <tr>
+                        <td>Small Cheesecake - 6 pcs</td>
+                        <td>€29</td>
+                    </tr>
+                    <tr>
+                        <td>Medium Cheesecake - 10 pcs</td>
+                        <td>€39</td>
+                    </tr>
+                    <tr>
+                        <td>Big Cheesecake - 14 pcs</td>
+                        <td>€44</td>
+                    </tr>
+                </table>
+
+                <h3>Special Banana Cream Pie Cheesecake</h3>
+                <p>A banana cream filling on homemade Nilla wafer crust, topped with a light cream & finished with our
+                    crushed Nilla wafers.</p>
+                <table class="cheesecake-table">
+                    <tr>
+                        <th>Article</th>
+                        <th>Price</th>
+                    </tr>
+                    <tr>
+                        <td>A slice</td>
+                        <td>€6.20</td>
+                    </tr>
+                    <tr>
+                        <td>Small Cheesecake - 6 pcs</td>
+                        <td>€29</td>
+                    </tr>
+                    <tr>
+                        <td>Medium Cheesecake - 10 pcs</td>
+                        <td>€39</td>
+                    </tr>
+                    <tr>
+                        <td>Big Cheesecake - 14 pcs</td>
+                        <td>€44</td>
+                    </tr>
+                </table>
+
+                <div class="hours">
+                    <h3>Horaires</h3>
+                    <table class="hours-table">
+                        <tr>
+                            <th>Jour</th>
+                            <th>Horaires</th>
+                        </tr>
+                        <tr>
+                            <td>Lundi</td>
+                            <td>Fermé</td>
+                        </tr>
+                        <tr>
+                            <td>Mardi</td>
+                            <td>12:00 - 14:30, 18:00 - 22:00</td>
+                        </tr>
+                        <tr>
+                            <td>Mercredi</td>
+                            <td>12:00 - 14:30, 18:00 - 22:00</td>
+                        </tr>
+                        <tr>
+                            <td>Jeudi</td>
+                            <td>12:00 - 14:30, 18:00 - 22:00</td>
+                        </tr>
+                        <tr>
+                            <td>Vendredi</td>
+                            <td>12:00 - 14:30, 18:00 - 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Samedi</td>
+                            <td>12:00 - 15:00, 18:00 - 23:00</td>
+                        </tr>
+                        <tr>
+                            <td>Dimanche</td>
+                            <td>12:00 - 15:00, 18:00 - 22:00</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="section_container">
+            <div class="footer_section">
+                <div class="links">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="reservation.html">Réservation</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="gallery.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_logo">
+                    <a href="index.html">
+                        <img src="./Untitled1.jpg" alt="La Fabrique Logo">
+                    </a>
+                </div>
+                <div class="contact">
+                    <ul>
+                        <li><i class='bx bx-current-location'></i> <span>Adresse</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>Chemin de Weyler</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>6700 Arlon</span></li>
+                        <li><i class='bx bxs-phone-call'></i> <span>+32 49424 6993</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Besar Kali. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menu = document.querySelector('.menu');
+        function toggleNav(isOpen) {
+            if (isOpen) {
+                menu.classList.add('open');
+            } else {
+                menu.classList.remove('open');
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Fabrique</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <svg onclick="toggleNav(true)" class="burger_icon" xmlns="http://www.w3.org/2000/svg" width="34px"
+                height="27px" viewBox="0 0 34 27" aria-label="Open menu">
+                <rect fill="#FFFFFF" width="34" height="4" />
+                <rect y="11" fill="#FFFFFF" width="34" height="4" />
+                <rect y="23" fill="#FFFFFF" width="34" height="4" />
+            </svg>
+            <span class="cross_icon" onclick="toggleNav(false)">X</span>
+            <ul class="menu">
+                <li><img src="./Untitled1.jpg" alt="La Fabrique Logo" class="imglogo"></li>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="gallery.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="langue">
+                    <label for="langue-select" class="sr-only"></label>
+                    <select name="langues" id="langue-select">
+                        <option value="FR">FR</option>
+                        <option value="EN">EN</option>
+                        <option value="NL">NL</option>
+                        <option value="DE">DE</option>
+                    </select>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>
+                “Un repas équilibré, du point de vue d’un petit garçon,
+                c’est une part de gâteau dans chaque main.”
+            </h1>
+            <p class="author">— Georges Plain</p>
+        </div>
+    </div>
+    <main class="container">
+
+        <div class="card">
+            <img src="./pexels-monserratsoldu-600620.jpg" alt="Loaf of artisan bread on a wooden table">
+            <div class="card-content">
+                <h2>De la passion et du travail</h2>
+                <p>Le pain que vous mangez, André Georges l'a élaboré avec passion. C'est le fruit de 45 ans
+                    d’expérience !</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./pexels-klaus-nielsen-6287581.jpg" alt="Premium flour being poured into a bowl">
+            <div class="card-content">
+                <h2>Farine premium</h2>
+                <p>Sélection de meuniers hors des sentiers battus pour une farine hautement qualitative.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./pexels-mariana-kurnyk-844465-1756064.jpg" alt="A fresh baguette being cut">
+            <div class="card-content">
+                <h2>Savoir-faire</h2>
+                <p>Cette farine est pétrie par les mains d'artisans boulangers-pâtissiers professionnels et passionnés.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./pexels-jeswin-1619573.jpg" alt="Traditional baking tools and ingredients on a rustic table">
+            <div class="card-content">
+                <h2>Tradition</h2>
+                <p>Nos produits de boulangerie et de pâtisserie sains et gourmands sont réalisés dans le respect des
+                    traditions.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="./pexels-markusspiske-94443.jpg" alt="Locally sourced flour being prepared">
+            <div class="card-content">
+                <h2>Circuit-court</h2>
+                <p>Nous privilégions le circuit-court à toutes les étapes en sélectionnant des ingrédients locaux et de
+                    saison.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="section_container">
+            <div class="footer_section">
+                <div class="links">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="./menu.html">Menu</a></li>
+                        <li><a href="./reservation.html">Réservation</a></li>
+                        <li><a href="./about.html">À propos</a></li>
+                        <li><a href="./gallery.html">Galerie</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_logo">
+                    <a href="index.html">
+                        <img src="./Untitled1.jpg" alt="La Fabrique Logo">
+                    </a>
+                </div>
+                <div class="contact">
+                    <ul>
+                        <li><i class='bx bx-current-location'></i> <span>Adresse</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>Chemin de Weyler</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>6700 Arlon</span></li>
+                        <li><i class='bx bxs-phone-call'></i> <span>+32 49424 6993</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Besar Kali. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menu = document.querySelector('.menu');
+        function toggleNav(isOpen) {
+            if (isOpen) {
+                menu.classList.add('open');
+            } else {
+                menu.classList.remove('open');
+            }
+        }
+    </script>
+</body>
+
+</html>

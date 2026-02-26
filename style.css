@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    background-color: #fcca73;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    background-color: #0D1B2A;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    position: fixed;
+    top: 0;
+    font-size: 15px;
+    z-index: 1000;
+    border-bottom: solid;
+}
+
+#langue-select {
+    background-color: #0D1B2A;
+    color: white;
+}
+
+.burger_icon,
+.cross_icon {
+    display: none;
+    padding: 5px;
+    margin: 5px;
+    border: 1px solid #eeeeee;
+    border-radius: 4px;
+    margin-left: auto;
+    cursor: pointer;
+}
+
+.cross_icon {
+    color: white;
+    font-size: 24px;
+    width: fit-content;
+    height: fit-content;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+li {
+    list-style-type: none;
+    margin-right: 30px;
+    text-transform: uppercase;
+}
+
+.imglogo {
+    height: 35px;
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    padding-right: 15px;
+}
+
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    justify-content: space-evenly;
+    padding-left: 0;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 80%;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .burger_icon {
+        display: block;
+    }
+
+    .burger_icon:has(~ .open) {
+        display: none;
+    }
+
+    .cross_icon:has(~ .open) {
+        display: block;
+    }
+
+    .menu.open {
+        display: block;
+    }
+
+    .menu.open li {
+        display: list-item;
+    }
+}
+
+footer {
+    background-color: #0D1B2A;
+    color: #fff;
+}
+
+.footer_section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_section a {
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.footer_logo {
+    display: flex;
+    align-items: center;
+}
+
+.links {
+    text-align: right;
+}
+
+.footer_section .links ul li {
+    margin: 10px 0;
+}
+
+.footer_section .links ul li a:hover {
+    text-decoration: underline;
+}
+
+.footer_section .contact ul li {
+    margin: 12px;
+    font-size: 16px;
+}
+
+.copyright {
+    color: #fff;
+    text-align: center;
+}

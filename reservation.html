@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation - La Fabrique</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reservation.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <svg onclick="toggleNav(true)" class="burger_icon" xmlns="http://www.w3.org/2000/svg" width="34px"
+                height="27px" viewBox="0 0 34 27">
+                <rect fill="#FFFFFF" width="34" height="4" />
+                <rect y="11" fill="#FFFFFF" width="34" height="4" />
+                <rect y="23" fill="#FFFFFF" width="34" height="4" />
+            </svg>
+            <span class="cross_icon" onclick="toggleNav(false)">X</span>
+            <menu class="menu">
+                <img src="./Untitled1.jpg" alt="Logo" class="imglogo">
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="./menu.html">Menu</a></li>
+                <li><a href="./reservation.html">Reservation</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="gallery.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="langue">
+                    <select name="langues" id="langue-select">
+                        <option value="FR">FR</option>
+                        <option value="EN">EN</option>
+                        <option value="NL">NL</option>
+                        <option value="DE">DE</option>
+                    </select>
+                </li>
+            </menu>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="reservation-form">
+            <h1>Réservez une table</h1>
+            <form action="submit_reservation.php" method="POST">
+                <fieldset>
+                    <legend>Informations de Réservation</legend>
+                    <div class="form-group">
+                        <label for="name">Nom:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Téléphone:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Date:</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Heure:</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Nombre de personnes:</label>
+                        <input type="number" id="guests" name="guests" min="1" max="10" required>
+                    </div>
+                    <button type="submit">Réserver</button>
+                </fieldset>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="section_container">
+            <div class="footer_section">
+                <div class="links">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="./menu.html">Menu</a></li>
+                        <li><a href="./reservation.html">Réservation</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="gallery.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_logo">
+                    <a href="index.html">
+                        <img src="./Untitled1.jpg" alt="La Fabrique Logo">
+                    </a>
+                </div>
+                <div class="contact">
+                    <ul>
+                        <li><i class='bx bx-current-location'></i> <span>Adresse</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>Chemin de Weyler</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>6700 Arlon</span></li>
+                        <li><i class='bx bxs-phone-call'></i> <span>+32 49424 6993</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Besar Kali. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menu = document.querySelector('.menu');
+        function toggleNav(isOpen) {
+            if (isOpen) {
+                menu.classList.add('open');
+            } else {
+                menu.classList.remove('open');
+            }
+        }
+    </script>
+</body>
+
+</html>

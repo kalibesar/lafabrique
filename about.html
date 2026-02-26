@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - La Fabrique</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <svg onclick="toggleNav(true)" class="burger_icon" xmlns="http://www.w3.org/2000/svg" width="34px"
+                height="27px" viewBox="0 0 34 27">
+                <rect fill="#FFFFFF" width="34" height="4" />
+                <rect y="11" fill="#FFFFFF" width="34" height="4" />
+                <rect y="23" fill="#FFFFFF" width="34" height="4" />
+            </svg>
+            <span class="cross_icon" onclick="toggleNav(false)">X</span>
+            <menu class="menu">
+                <img src="./Untitled1.jpg" alt="Logo" class="imglogo">
+                <li><a href="./index.html">Accueil</a></li>
+                <li><a href="./menu.html">Menu</a></li>
+                <li><a href="./reservation.html">Réservation</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="gallery.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="langue">
+                    <select name="langues" id="langue-select">
+                        <option value="FR">FR</option>
+                        <option value="EN">EN</option>
+                        <option value="NL">NL</option>
+                        <option value="DE">DE</option>
+                    </select>
+                </li>
+            </menu>
+        </nav>
+    </header>
+
+    <main class="about-container">
+        <section class="intro-section">
+            <h1>À propos de La Fabrique</h1>
+            <p>Bienvenue à La Fabrique, où chaque bouchée raconte une histoire de passion, de tradition, et
+                d'excellence. Depuis plus de 45 ans, nous sommes fiers de perpétuer l'art de la boulangerie et de la
+                pâtisserie artisanale.</p>
+        </section>
+
+        <section class="values-section">
+            <div class="value-card">
+                <img src="./pexels-expect-best-79873-251610.jpg" alt="Passion">
+                <h2>Notre Passion</h2>
+                <p>Chaque produit que nous créons est une célébration de notre passion pour l'art de la boulangerie.
+                    Nous mettons notre cœur dans tout ce que nous faisons.</p>
+            </div>
+            <div class="value-card">
+                <img src="./pexels-jeswin-1619574.jpg" alt="Tradition">
+                <h2>Tradition</h2>
+                <p>Respecter les méthodes traditionnelles est au cœur de notre travail. C'est ce qui rend nos pains et
+                    pâtisseries si authentiques et savoureux.</p>
+            </div>
+            <div class="value-card">
+                <img src="./pexels-pixabay-357628.jpg" alt="Qualité">
+                <h2>Qualité</h2>
+                <p>Nous sélectionnons soigneusement nos ingrédients, privilégiant les produits locaux et de saison pour
+                    garantir une qualité irréprochable.</p>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <h2>Notre Histoire</h2>
+            <p>La Fabrique a été fondée en 1979 par André Georges, un artisan boulanger passionné. Depuis ses débuts,
+                l'entreprise a su se développer tout en gardant l'essence de ce qui la rend unique : un amour pour les
+                produits frais et de qualité, fabriqués selon des méthodes artisanales. Aujourd'hui, nous continuons à
+                honorer cet héritage avec une équipe dévouée d'artisans boulangers et pâtissiers.</p>
+        </section>
+
+        <section class="team-section">
+            <h2>Notre Équipe</h2>
+            <div class="team-members">
+                <div class="team-member">
+                    <img src="./pexels-tkirkgoz-19419540.jpg" alt="André Georges">
+                    <h3>André Georges</h3>
+                    <p>Fondateur et Maître Boulanger</p>
+                </div>
+                <div class="team-member">
+                    <img src="./pexels-shvets-production-7525162.jpg" alt="Marie Dubois">
+                    <h3>Marie Dubois</h3>
+                    <p>Chef Pâtissière</p>
+                </div>
+                <div class="team-member">
+                    <img src="./pexels-gustavo-fring-7447281.jpg" alt="Jean Lefèvre">
+                    <h3>Jean Lefèvre</h3>
+                    <p>Responsable Qualité</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="section_container">
+            <div class="footer_section">
+                <div class="links">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="./menu.html">Menu</a></li>
+                        <li><a href="./reservation.html">Réservation</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="gallery.html">Galerie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_logo">
+                    <a href="index.html">
+                        <img src="./Untitled1.jpg" alt="La Fabrique Logo">
+                    </a>
+                </div>
+                <div class="contact">
+                    <ul>
+                        <li><i class='bx bx-current-location'></i> <span>Adresse</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>Chemin de Weyler</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>6700</span></li>
+                        <li><i class='bx bx-current-location'></i> <span>Arlon</span></li>
+                        <li><i class='bx bxs-phone-call'></i> <span>+32 49424 6993</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Besar Kali. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="application/javascript">
+        const menu = document.querySelector('.menu');
+        function toggleNav(isOpen) {
+            if (isOpen) {
+                menu.classList.add('open');
+            } else {
+                menu.classList.remove('open');
+            }
+        }
+    </script>
+</body>
+
+</html>

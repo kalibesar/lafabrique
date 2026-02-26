@@ -1,0 +1,13 @@
+All user agents are allowed to visit the following sections
+User-agent: *
+Allow: /index.html
+Allow: /menu.html
+Allow: /reservation.html
+Allow: /contact.html
+
+# Block access to the following directories
+Disallow: /admin/
+Disallow: /cgi-bin/
+
+# Specify the location of the sitemap
+Sitemap: https://ns3044456.ip-51-255-92.eu/sftp/Besar/website/sitemap.xml
