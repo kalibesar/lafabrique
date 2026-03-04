@@ -57,3 +57,33 @@
 .card-content {
     padding: 20px;
 }
+@media (max-width: 768px) {
+    .hero {
+        padding: 20px;
+        height: 50vh;
+    }
+
+    .hero-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .author {
+        font-size: 0.95rem;
+    }
+
+    .card {
+        width: 90%;
+        margin: 10px auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: 45vh;
+        padding: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 1.3rem;
+    }
+}
